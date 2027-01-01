@@ -2,9 +2,9 @@
 
 ## Build requirements
 
-The local tarball includes Blood source and its dependency lockfile. Install Blood 0.0.28 or set `BLOOD_CLI_BIN` to its absolute path. Source builds run `blood pkg fetch` before compilation. The first build needs Git and network access to fetch the locked dependencies.
+The local tarball includes Blood source and its dependency lockfile. Install Blood 0.0.30 or set `BLOOD_CLI_BIN` to its absolute path. Source builds run `blood pkg fetch` before compilation. The first build needs Git and network access to fetch the locked dependencies.
 
-On Apple Silicon, install the Xcode Command Line Tools. On Linux use Clang 19 and LLD 19. Clang 16 failed to compile the generated LLVM IR in our ARM64 tests. These commands install the prerequisites on Debian 12.
+On Apple Silicon, install the Xcode Command Line Tools with Apple Clang 17 or newer. On Linux use Clang 19 and LLD 19. Clang 16 failed to compile the generated LLVM IR in our ARM64 tests. These commands install the prerequisites on Debian 12.
 
 ```sh
 apt-get update
