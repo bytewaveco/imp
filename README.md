@@ -11,7 +11,7 @@
 <br>
 
 > [!NOTE]
-> **Experimental.** Built on [Blood](https://github.com/anomalyco/blood) (`0.0.28`, pre-alpha). Targets long-lived native server hosts rather than serverless or edge presets.
+> **Experimental.** Built on [Blood](https://github.com/anomalyco/blood) (`0.0.30`, pre-alpha). Targets long-lived native server hosts rather than serverless or edge presets.
 
 Nuxt 5 decouples the server engine behind `server.builder`. Imp drops a **~1 MB native Blood binary** in front of a supervised pool of thin Node.js workers — serving static assets, route rules, SWR cache hits, and WebSocket framing natively while keeping your Vue SSR and TypeScript `server/` handlers untouched.
 
@@ -19,7 +19,7 @@ When you want zero-JS, zero-IPC speed on a hot endpoint, drop a `.blood` file ri
 
 ## Get started
 
-Use Node 24, pnpm 11 and [Blood 0.0.28](https://github.com/anomalyco/blood/releases/tag/v0.0.28) on the build machine. Imp currently targets Nuxt `5.0.0-alpha.0`. Build on the same OS and architecture as your server. See the [compiler prerequisites](docs/configuration.md#build-requirements) for Linux and macOS.
+Use Node 24, pnpm 11 and [Blood 0.0.30](https://github.com/anomalyco/blood/releases/tag/v0.0.30) on the build machine. Imp currently targets Nuxt `5.0.0-alpha.0`. Build on the same OS and architecture as your server. See the [compiler prerequisites](docs/configuration.md#build-requirements) for Linux and macOS.
 
 From this checkout, create a local tarball with the compiled TypeScript and native source.
 

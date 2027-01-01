@@ -321,7 +321,7 @@ export async function compileNativeBloodBinary(options: {
   } catch (err: any) {
     if (err?.code === 'ENOENT') {
       const alternative = routes.length ? '' : ' Or set IMP_SERVER_BIN to a compatible prebuilt binary.'
-      throw new Error(`[imp] Cannot find ${bloodBin}. Install Blood 0.0.28 or set BLOOD_CLI_BIN.${alternative}`)
+      throw new Error(`[imp] Cannot find ${bloodBin}. Install Blood 0.0.30 or set BLOOD_CLI_BIN.${alternative}`)
     }
     const detail = [err?.stdout, err?.stderr].filter(Boolean).join('\n').trim()
     throw new Error(
